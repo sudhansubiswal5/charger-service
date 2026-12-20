@@ -1,0 +1,13 @@
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+venv/
+
+# The data file from the brief is confidential: keep it out of git.
+# Tests and the replay script look for it here if you drop it in.
+charger_events.json
+
+# macOS
+.DS_Store
