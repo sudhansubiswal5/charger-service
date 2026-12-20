@@ -1,0 +1,30 @@
+* { box-sizing: border-box; }
+body { margin: 0; font: 15px/1.45 system-ui, -apple-system, sans-serif; color: #1d2430; background: #f6f7f9; }
+header { display: flex; align-items: center; gap: 24px; padding: 14px 24px; background: #fff; border-bottom: 1px solid #e3e6ea; }
+h1 { font-size: 18px; margin: 0; }
+nav a { margin-right: 16px; color: #556; text-decoration: none; padding-bottom: 4px; }
+nav a.active { color: #111; border-bottom: 2px solid #2563eb; }
+.toolbar { display: flex; align-items: center; gap: 10px; padding: 12px 24px; flex-wrap: wrap; }
+.toolbar input { margin-left: 6px; padding: 4px 6px; font: inherit; }
+button { font: inherit; padding: 5px 12px; border: 1px solid #2563eb; background: #2563eb; color: #fff; border-radius: 6px; cursor: pointer; }
+button.secondary { background: #fff; color: #2563eb; }
+main { padding: 12px 24px 32px; }
+.muted { color: #6b7280; }
+.error { margin: 0 24px 12px; padding: 10px 14px; background: #fdecec; color: #9b1c1c; border-radius: 6px; }
+.cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); gap: 14px; margin-bottom: 22px; }
+.card { background: #fff; border: 1px solid #e3e6ea; border-radius: 10px; padding: 14px 16px; }
+.card .label { color: #6b7280; font-size: 13px; }
+.card .value { font-size: 26px; font-weight: 600; margin-top: 4px; }
+.card .sub { color: #6b7280; font-size: 13px; }
+.card.bad .value { color: #b91c1c; }
+table { width: 100%; border-collapse: collapse; background: #fff; border: 1px solid #e3e6ea; border-radius: 10px; overflow: hidden; }
+th, td { text-align: left; padding: 8px 12px; border-bottom: 1px solid #eef0f3; }
+th { background: #fafbfc; font-weight: 600; font-size: 13px; color: #4b5563; }
+td.num { text-align: right; font-variant-numeric: tabular-nums; }
+tr.offline td { background: #fff4f4; }
+.badge { display: inline-block; padding: 1px 8px; border-radius: 999px; font-size: 12px; font-weight: 600; }
+.badge.online, .badge.completed { background: #e7f6ec; color: #166534; }
+.badge.offline, .badge.missing_start { background: #fde2e2; color: #991b1b; }
+.badge.in_progress { background: #e0ecff; color: #1e40af; }
+.filters { margin: 0 0 12px; display: flex; gap: 16px; align-items: center; }
+h2 { font-size: 16px; margin: 18px 0 10px; }
